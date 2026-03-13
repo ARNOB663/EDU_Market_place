@@ -1,0 +1,15 @@
+.page { min-height: 70vh; display: flex; align-items: center; justify-content: center; padding: var(--space-8); }
+.card { text-align: center; background: var(--white); border-radius: var(--radius-xl); padding: var(--space-12) var(--space-10); box-shadow: var(--shadow-lg); max-width: 520px; width: 100%; animation: fadeInUp 0.5s ease; }
+.icon { color: var(--success); margin-bottom: var(--space-5); }
+.card h1 { font-size: var(--font-2xl); margin-bottom: var(--space-3); color: var(--text-primary); }
+.subtitle { color: var(--text-secondary); margin-bottom: var(--space-6); }
+.orderInfo { background: var(--bg); border-radius: var(--radius-lg); padding: var(--space-5); margin-bottom: var(--space-6); }
+.infoRow { display: flex; justify-content: space-between; padding: var(--space-2) 0; font-size: var(--font-sm); }
+.infoRow span { color: var(--text-muted); }
+.infoRow strong { color: var(--text-primary); }
+.note { font-size: var(--font-sm); color: var(--text-muted); margin-bottom: var(--space-6); line-height: 1.6; }
+.actions { display: flex; flex-direction: column; gap: var(--space-3); }
+.primaryBtn { display: flex; align-items: center; justify-content: center; gap: var(--space-2); padding: var(--space-3); background: var(--primary); color: var(--white); border-radius: var(--radius); font-weight: 700; }
+.primaryBtn:hover { background: var(--primary-dark); }
+.secondaryBtn { display: flex; align-items: center; justify-content: center; gap: var(--space-2); padding: var(--space-3); color: var(--text-secondary); font-weight: 600; font-size: var(--font-sm); }
+.secondaryBtn:hover { color: var(--primary); }
